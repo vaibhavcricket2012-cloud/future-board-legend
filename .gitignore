@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Production build output (built on host during deploy)
+dist/
+
+# Environment secrets (never commit API keys!)
+.env
+.env.*
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
